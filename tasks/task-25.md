@@ -3,13 +3,15 @@ id: task-25
 uid: 09c5e123-5927-4344-b855-1959976c1c66
 type: task
 title: "Change Pi mdHeading to warning (ochre) for Option B (.pi:task-948)"
-state: todo
+state: "in-progress"
 tags: ["ask"]
 accord:
-  status: "ready"
-  updatedAt: "2026-12-04T01:36:31Z"
+  status: "claimed"
+  claimedAt: "2026-12-04T01:36:34Z"
+  updatedAt: "2026-12-04T01:36:34Z"
 createdAt: "2026-12-04T01:36:31Z"
-updatedAt: "2026-12-04T01:36:31Z"
+updatedAt: "2026-12-04T01:36:34Z"
+assignee: "pi:t41"
 ---
 
 ## Description
