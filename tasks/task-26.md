@@ -3,13 +3,15 @@ id: task-26
 uid: 5af3788f-2915-44c9-b182-142221287d74
 type: task
 title: "Restore Pi mdHeading to accent (fern) for Option A (.pi:task-948)"
-state: todo
+state: "in-progress"
 tags: ["ask"]
 accord:
-  status: "ready"
-  updatedAt: "2026-12-04T03:19:39Z"
+  status: "claimed"
+  claimedAt: "2026-12-04T03:19:42Z"
+  updatedAt: "2026-12-04T03:19:42Z"
 createdAt: "2026-12-04T03:19:39Z"
-updatedAt: "2026-12-04T03:19:39Z"
+updatedAt: "2026-12-04T03:19:42Z"
+assignee: "pi:t41"
 ---
 
 ## Description
