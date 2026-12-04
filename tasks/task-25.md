@@ -7,11 +7,11 @@ state: "in-progress"
 tags: ["ask"]
 accord:
   status: "claimed"
-  claimedAt: "2026-12-04T01:36:34Z"
-  updatedAt: "2026-12-04T01:36:34Z"
+  claimedAt: "2026-12-04T01:36:47Z"
+  updatedAt: "2026-12-04T01:36:47Z"
 createdAt: "2026-12-04T01:36:31Z"
-updatedAt: "2026-12-04T01:36:34Z"
-assignee: "pi:t41"
+updatedAt: "2026-12-04T01:36:47Z"
+assignee: "pi:ochre-pi-headings"
 ---
 
 ## Description
