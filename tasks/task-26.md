@@ -7,11 +7,11 @@ state: "in-progress"
 tags: ["ask"]
 accord:
   status: "claimed"
-  claimedAt: "2026-12-04T03:19:42Z"
-  updatedAt: "2026-12-04T03:19:42Z"
+  claimedAt: "2026-12-04T03:20:00Z"
+  updatedAt: "2026-12-04T03:20:00Z"
 createdAt: "2026-12-04T03:19:39Z"
-updatedAt: "2026-12-04T03:19:42Z"
-assignee: "pi:t41"
+updatedAt: "2026-12-04T03:20:00Z"
+assignee: "pi:restore-fern-headings"
 ---
 
 ## Description
