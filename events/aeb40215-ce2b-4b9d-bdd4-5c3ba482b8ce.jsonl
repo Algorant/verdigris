@@ -217,3 +217,4 @@
 {"ts":"2026-12-04T01:36:34Z","event":"accord.claimed","id":"task-25","actor":"aeb40215-ce2b-4b9d-bdd4-5c3ba482b8ce","seq":217,"data":{}}
 {"ts":"2026-12-04T01:36:47Z","event":"accord.claimed","id":"task-25","actor":"aeb40215-ce2b-4b9d-bdd4-5c3ba482b8ce","seq":218,"data":{}}
 {"ts":"2026-12-04T01:38:06Z","event":"accord.resumed","id":"task-25","actor":"aeb40215-ce2b-4b9d-bdd4-5c3ba482b8ce","seq":219,"data":{}}
+{"ts":"2026-12-04T01:39:01Z","event":"task.completed","id":"task-25","actor":"aeb40215-ce2b-4b9d-bdd4-5c3ba482b8ce","seq":220,"data":{}}

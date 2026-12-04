@@ -3,15 +3,18 @@ id: task-25
 uid: 09c5e123-5927-4344-b855-1959976c1c66
 type: task
 title: "Change Pi mdHeading to warning (ochre) for Option B (.pi:task-948)"
-state: "in-progress"
 tags: ["ask"]
 accord:
   status: "claimed"
   claimedAt: "2026-12-04T01:36:47Z"
-  updatedAt: "2026-12-04T01:38:06Z"
+  updatedAt: "2026-12-04T01:39:01Z"
 createdAt: "2026-12-04T01:36:31Z"
-updatedAt: "2026-12-04T01:38:06Z"
+updatedAt: "2026-12-04T01:39:01Z"
 assignee: "pi:ochre-pi-headings"
+archivedAt: "2026-12-04T01:39:01Z"
+resolution:
+  outcome: "completed"
+  note: "Corrected mdHeading to the existing ochre variable and amended the unintegrated commit to 36bb7b8; the real Pi CLI accepted the theme offline without a model prompt.; merged bfb2a8c5adbd0b93289ddc044851b1b26cca6f98..36bb7b80a54999cccb462d5fbf256375d5519131; revert: git -C \"/home/algorant/Projects/verdigris\" revert --no-edit bfb2a8c5adbd0b93289ddc044851b1b26cca6f98..36bb7b80a54999cccb462d5fbf256375d5519131"
 ---
 
 ## Description
