@@ -221,3 +221,4 @@
 {"ts":"2026-12-04T03:19:39Z","event":"task.created","id":"task-26","actor":"aeb40215-ce2b-4b9d-bdd4-5c3ba482b8ce","seq":221,"data":{"title":"Restore Pi mdHeading to accent (fern) for Option A (.pi:task-948)"}}
 {"ts":"2026-12-04T03:19:42Z","event":"accord.claimed","id":"task-26","actor":"aeb40215-ce2b-4b9d-bdd4-5c3ba482b8ce","seq":222,"data":{}}
 {"ts":"2026-12-04T03:20:00Z","event":"accord.claimed","id":"task-26","actor":"aeb40215-ce2b-4b9d-bdd4-5c3ba482b8ce","seq":223,"data":{}}
+{"ts":"2026-12-04T03:33:35Z","event":"task.completed","id":"task-26","actor":"aeb40215-ce2b-4b9d-bdd4-5c3ba482b8ce","seq":224,"data":{}}
